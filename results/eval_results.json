@@ -1,0 +1,178 @@
+{
+ "k": 5,
+ "n_questions": 71,
+ "n_answerable": 55,
+ "retrieval": {
+  "bm25": {
+   "problem": {
+    "n": 20,
+    "ad_hit@1": 0.95,
+    "ad_hit@5": 1.0,
+    "mrr": 0.975,
+    "section_hit@5": 1.0
+   },
+   "ALL": {
+    "n": 55,
+    "ad_hit@1": 0.891,
+    "ad_hit@5": 0.982,
+    "mrr": 0.939,
+    "section_hit@5": 0.945
+   },
+   "applicability": {
+    "n": 15,
+    "ad_hit@1": 0.667,
+    "ad_hit@5": 0.933,
+    "mrr": 0.811,
+    "section_hit@5": 0.867
+   },
+   "supersession": {
+    "n": 10,
+    "ad_hit@1": 1.0,
+    "ad_hit@5": 1.0,
+    "mrr": 1.0,
+    "section_hit@5": 0.9
+   },
+   "date": {
+    "n": 10,
+    "ad_hit@1": 1.0,
+    "ad_hit@5": 1.0,
+    "mrr": 1.0,
+    "section_hit@5": 1.0
+   }
+  },
+  "tfidf": {
+   "problem": {
+    "n": 20,
+    "ad_hit@1": 0.9,
+    "ad_hit@5": 1.0,
+    "mrr": 0.938,
+    "section_hit@5": 1.0
+   },
+   "ALL": {
+    "n": 55,
+    "ad_hit@1": 0.891,
+    "ad_hit@5": 0.945,
+    "mrr": 0.918,
+    "section_hit@5": 0.909
+   },
+   "applicability": {
+    "n": 15,
+    "ad_hit@1": 0.8,
+    "ad_hit@5": 0.8,
+    "mrr": 0.815,
+    "section_hit@5": 0.733
+   },
+   "supersession": {
+    "n": 10,
+    "ad_hit@1": 0.9,
+    "ad_hit@5": 1.0,
+    "mrr": 0.95,
+    "section_hit@5": 0.9
+   },
+   "date": {
+    "n": 10,
+    "ad_hit@1": 1.0,
+    "ad_hit@5": 1.0,
+    "mrr": 1.0,
+    "section_hit@5": 1.0
+   }
+  },
+  "hybrid": {
+   "problem": {
+    "n": 20,
+    "ad_hit@1": 0.9,
+    "ad_hit@5": 1.0,
+    "mrr": 0.95,
+    "section_hit@5": 1.0
+   },
+   "ALL": {
+    "n": 55,
+    "ad_hit@1": 0.891,
+    "ad_hit@5": 0.982,
+    "mrr": 0.938,
+    "section_hit@5": 0.927
+   },
+   "applicability": {
+    "n": 15,
+    "ad_hit@1": 0.8,
+    "ad_hit@5": 0.933,
+    "mrr": 0.873,
+    "section_hit@5": 0.8
+   },
+   "supersession": {
+    "n": 10,
+    "ad_hit@1": 0.9,
+    "ad_hit@5": 1.0,
+    "mrr": 0.95,
+    "section_hit@5": 0.9
+   },
+   "date": {
+    "n": 10,
+    "ad_hit@1": 1.0,
+    "ad_hit@5": 1.0,
+    "mrr": 1.0,
+    "section_hit@5": 1.0
+   }
+  },
+  "pipeline": {
+   "problem": {
+    "n": 20,
+    "ad_hit@1": 0.9,
+    "ad_hit@5": 1.0,
+    "mrr": 0.95,
+    "section_hit@5": 1.0
+   },
+   "ALL": {
+    "n": 55,
+    "ad_hit@1": 0.927,
+    "ad_hit@5": 0.982,
+    "mrr": 0.952,
+    "section_hit@5": 0.982
+   },
+   "applicability": {
+    "n": 15,
+    "ad_hit@1": 0.867,
+    "ad_hit@5": 0.933,
+    "mrr": 0.892,
+    "section_hit@5": 0.933
+   },
+   "supersession": {
+    "n": 10,
+    "ad_hit@1": 1.0,
+    "ad_hit@5": 1.0,
+    "mrr": 1.0,
+    "section_hit@5": 1.0
+   },
+   "date": {
+    "n": 10,
+    "ad_hit@1": 1.0,
+    "ad_hit@5": 1.0,
+    "mrr": 1.0,
+    "section_hit@5": 1.0
+   }
+  }
+ },
+ "abstention": {
+  "raw_top_score": {
+   "auc": 0.978
+  },
+  "score_per_query_token": {
+   "auc": 0.923
+  },
+  "rule": {
+   "feature": "raw_top_score",
+   "threshold": 22.71,
+   "answerable_kept_test": 0.889,
+   "unanswerable_refused_test": 1.0,
+   "n_test_answerable": 27,
+   "n_test_unanswerable": 8
+  },
+  "unknown_term_rule": {
+   "unanswerable_refused": "15/16",
+   "answerable_wrongly_refused": "0/55",
+   "not_refused": [
+    "What is the capital of France?"
+   ]
+  }
+ }
+}

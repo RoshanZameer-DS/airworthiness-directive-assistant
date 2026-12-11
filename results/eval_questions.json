@@ -1,0 +1,611 @@
+[
+ {
+  "type": "problem",
+  "question": "Which airworthiness directive was prompted by a report that the cabin lateral sliding plug door failed its emergency jettisoning test; subsequent investigation revealed that the jettison handle cable interfered with the cable clamps?",
+  "gold_ads": [
+   "2026-13-01"
+  ],
+  "gold_kind": "unsafe_condition",
+  "id": "Q001"
+ },
+ {
+  "type": "problem",
+  "question": "Which airworthiness directive was prompted by reports of cracking of the intermediate pressure (IP) compressor variable inlet guide vanes (VIGVs) due to high-cycle fatigue propagation?",
+  "gold_ads": [
+   "2026-16-08"
+  ],
+  "gold_kind": "unsafe_condition",
+  "id": "Q002"
+ },
+ {
+  "type": "problem",
+  "question": "Which airworthiness directive was prompted by a report of a broken hose of the draining system in the rear cargo compartment due to hot air leakage from an engine combustion chamber drain valve failure?",
+  "gold_ads": [
+   "2026-05-09"
+  ],
+  "gold_kind": "unsafe_condition",
+  "id": "Q003"
+ },
+ {
+  "type": "problem",
+  "question": "Which airworthiness directive was prompted by a report that cracks were detected on frame (FR) 16 and FR20 web holes and passenger door intercostal fitting holes at the door stop fitting locations, and a determination that a certain compliance time must be clarified?",
+  "gold_ads": [
+   "2026-12-02"
+  ],
+  "gold_kind": "unsafe_condition",
+  "id": "Q004"
+ },
+ {
+  "type": "problem",
+  "question": "Which airworthiness directive was prompted by reports of fuel tank connection hose deterioration and reports of affected parts that were installed during production on Model DA 40 NG airplanes?",
+  "gold_ads": [
+   "2026-06-03"
+  ],
+  "gold_kind": "unsafe_condition",
+  "id": "Q005"
+ },
+ {
+  "type": "problem",
+  "question": "Which airworthiness directive was prompted by a report of the stall warning protection system (SWPS) engaging when not appropriate?",
+  "gold_ads": [
+   "2026-12-01"
+  ],
+  "gold_kind": "unsafe_condition",
+  "id": "Q006"
+ },
+ {
+  "type": "problem",
+  "question": "Which airworthiness directive was prompted by reports of undetected water leaks from the faucet control module (FCM) migrating below the passenger floor in multiple lavatory locations during flight, and into the electronic equipment bay(s)?",
+  "gold_ads": [
+   "2026-02-10"
+  ],
+  "gold_kind": "unsafe_condition",
+  "id": "Q007"
+ },
+ {
+  "type": "problem",
+  "question": "Which airworthiness directive was prompted by occurrences of uncommanded rudder deflection caused by a cracked nose landing gear (NLG) hydraulic actuator rod end?",
+  "gold_ads": [
+   "2026-14-08"
+  ],
+  "gold_kind": "unsafe_condition",
+  "id": "Q008"
+ },
+ {
+  "type": "problem",
+  "question": "Which airworthiness directive was prompted by reports of electronic centralized aircraft monitor (ECAM) messages requiring flight control remote module (FCRM) replacement linked to solder structural fatigue?",
+  "gold_ads": [
+   "2026-03-01"
+  ],
+  "gold_kind": "unsafe_condition",
+  "id": "Q009"
+ },
+ {
+  "type": "problem",
+  "question": "Which airworthiness directive was prompted by reports of non-conformances leading to low oil pressure events on low life oil pumps due to a failure mode affecting the oil pump input coupling shear neck?",
+  "gold_ads": [
+   "2026-18-52"
+  ],
+  "gold_kind": "unsafe_condition",
+  "id": "Q010"
+ },
+ {
+  "type": "problem",
+  "question": "Which airworthiness directive was prompted by a report that track attachments used on certain cabin attendant seats are non-compliant?",
+  "gold_ads": [
+   "2026-10-05"
+  ],
+  "gold_kind": "unsafe_condition",
+  "id": "Q011"
+ },
+ {
+  "type": "problem",
+  "question": "Which airworthiness directive was prompted by an April 2018 event involving an engine failure due to a fractured fan blade that led to the engine inlet cowl disintegrating and debris penetrating the fuselage, resulting in one fatality, and the development of improved inspection methods?",
+  "gold_ads": [
+   "2026-22-14"
+  ],
+  "gold_kind": "unsafe_condition",
+  "id": "Q012"
+ },
+ {
+  "type": "problem",
+  "question": "Which airworthiness directive was prompted by reports of cracks in the bear strap at the forward upper corner of the forward galley door cutout?",
+  "gold_ads": [
+   "2026-15-11"
+  ],
+  "gold_kind": "unsafe_condition",
+  "id": "Q013"
+ },
+ {
+  "type": "problem",
+  "question": "Which airworthiness directive was prompted by a report of cracks on the left-hand (LH) and right-hand (RH) tube assemblies installed on the brake pedal assemblies?",
+  "gold_ads": [
+   "2026-10-03"
+  ],
+  "gold_kind": "unsafe_condition",
+  "id": "Q014"
+ },
+ {
+  "type": "problem",
+  "question": "Which airworthiness directive was prompted by reports of the accumulation of water in electrical connectors located in the aft fuselage directly below the empennage, resulting in empennage flight control related crew alerting system (CAS) messages?",
+  "gold_ads": [
+   "2026-09-04"
+  ],
+  "gold_kind": "unsafe_condition",
+  "id": "Q015"
+ },
+ {
+  "type": "problem",
+  "question": "Which airworthiness directive was prompted by a heavy maintenance check that found corrosion damage on a Model 767 satellite communications (SATCOM) high gain antenna adapter plate?",
+  "gold_ads": [
+   "2026-04-10"
+  ],
+  "gold_kind": "unsafe_condition",
+  "id": "Q016"
+ },
+ {
+  "type": "problem",
+  "question": "Which airworthiness directive was prompted by a determination that new or more restrictive airworthiness limitations are necessary?",
+  "gold_ads": [
+   "2026-14-09"
+  ],
+  "gold_kind": "unsafe_condition",
+  "id": "Q017"
+ },
+ {
+  "type": "problem",
+  "question": "Which airworthiness directive was prompted by reports of the engine mount cracking near the propeller head?",
+  "gold_ads": [
+   "2026-07-03"
+  ],
+  "gold_kind": "unsafe_condition",
+  "id": "Q018"
+ },
+ {
+  "type": "problem",
+  "question": "Which airworthiness directive was prompted by reports of various deficiencies on the parts installed on the jettisonable window system?",
+  "gold_ads": [
+   "2026-11-01"
+  ],
+  "gold_kind": "unsafe_condition",
+  "id": "Q019"
+ },
+ {
+  "type": "problem",
+  "question": "Which airworthiness directive was prompted by a determination that additional airplanes are subject to the unsafe condition?",
+  "gold_ads": [
+   "2026-25-04"
+  ],
+  "gold_kind": "unsafe_condition",
+  "id": "Q020"
+ },
+ {
+  "type": "applicability",
+  "question": "Is there an airworthiness directive that applies to model GVIII-G800?",
+  "gold_ads": [
+   "2026-13-51"
+  ],
+  "gold_kind": "applicability",
+  "id": "Q021"
+ },
+ {
+  "type": "applicability",
+  "question": "Is there an airworthiness directive that applies to model 757-300?",
+  "gold_ads": [
+   "2026-20-04"
+  ],
+  "gold_kind": "applicability",
+  "id": "Q022"
+ },
+ {
+  "type": "applicability",
+  "question": "Is there an airworthiness directive that applies to model S-61?",
+  "gold_ads": [
+   "2026-11-05",
+   "2026-15-17"
+  ],
+  "gold_kind": "applicability",
+  "id": "Q023"
+ },
+ {
+  "type": "applicability",
+  "question": "Is there an airworthiness directive that applies to model 737-100?",
+  "gold_ads": [
+   "2026-09-12",
+   "2026-13-13"
+  ],
+  "gold_kind": "applicability",
+  "id": "Q024"
+ },
+ {
+  "type": "applicability",
+  "question": "Is there an airworthiness directive that applies to model 717-200?",
+  "gold_ads": [
+   "2026-13-15"
+  ],
+  "gold_kind": "applicability",
+  "id": "Q025"
+ },
+ {
+  "type": "applicability",
+  "question": "Is there an airworthiness directive that applies to model GEnx-1B64?",
+  "gold_ads": [
+   "2026-04-09",
+   "2026-14-03"
+  ],
+  "gold_kind": "applicability",
+  "id": "Q026"
+ },
+ {
+  "type": "applicability",
+  "question": "Is there an airworthiness directive that applies to model 787-10?",
+  "gold_ads": [
+   "2026-09-01",
+   "2026-13-07"
+  ],
+  "gold_kind": "applicability",
+  "id": "Q027"
+ },
+ {
+  "type": "applicability",
+  "question": "Is there an airworthiness directive that applies to model Trent7000-72?",
+  "gold_ads": [
+   "2026-17-06"
+  ],
+  "gold_kind": "applicability",
+  "id": "Q028"
+ },
+ {
+  "type": "applicability",
+  "question": "Is there an airworthiness directive that applies to model A330-243?",
+  "gold_ads": [
+   "2026-18-09",
+   "2026-21-03"
+  ],
+  "gold_kind": "applicability",
+  "id": "Q029"
+ },
+ {
+  "type": "applicability",
+  "question": "Is there an airworthiness directive that applies to model ATR42-500?",
+  "gold_ads": [
+   "2026-10-08",
+   "2026-16-07",
+   "2026-18-01"
+  ],
+  "gold_kind": "applicability",
+  "id": "Q030"
+ },
+ {
+  "type": "applicability",
+  "question": "Is there an airworthiness directive that applies to model AEIO-320?",
+  "gold_ads": [
+   "2026-04-11"
+  ],
+  "gold_kind": "applicability",
+  "id": "Q031"
+ },
+ {
+  "type": "applicability",
+  "question": "Is there an airworthiness directive that applies to model MD-10-10?",
+  "gold_ads": [
+   "2026-13-15"
+  ],
+  "gold_kind": "applicability",
+  "id": "Q032"
+ },
+ {
+  "type": "applicability",
+  "question": "Is there an airworthiness directive that applies to model SH-3?",
+  "gold_ads": [
+   "2026-11-05",
+   "2026-15-17"
+  ],
+  "gold_kind": "applicability",
+  "id": "Q033"
+ },
+ {
+  "type": "applicability",
+  "question": "Is there an airworthiness directive that applies to model A319-153?",
+  "gold_ads": [
+   "2026-09-06"
+  ],
+  "gold_kind": "applicability",
+  "id": "Q034"
+ },
+ {
+  "type": "applicability",
+  "question": "Is there an airworthiness directive that applies to model A319-115?",
+  "gold_ads": [
+   "2026-18-03"
+  ],
+  "gold_kind": "applicability",
+  "id": "Q035"
+ },
+ {
+  "type": "supersession",
+  "question": "Which airworthiness directive replaced AD 2025-03-06?",
+  "gold_ads": [
+   "2026-09-03"
+  ],
+  "gold_kind": "affected_ads",
+  "id": "Q036"
+ },
+ {
+  "type": "supersession",
+  "question": "Which airworthiness directive replaced AD 2026-21-08?",
+  "gold_ads": [
+   "2026-24-05"
+  ],
+  "gold_kind": "affected_ads",
+  "id": "Q037"
+ },
+ {
+  "type": "supersession",
+  "question": "Which airworthiness directive replaced AD 2025-16-12?",
+  "gold_ads": [
+   "2026-15-13"
+  ],
+  "gold_kind": "affected_ads",
+  "id": "Q038"
+ },
+ {
+  "type": "supersession",
+  "question": "Which airworthiness directive replaced AD 2024-08-05?",
+  "gold_ads": [
+   "2026-03-07"
+  ],
+  "gold_kind": "affected_ads",
+  "id": "Q039"
+ },
+ {
+  "type": "supersession",
+  "question": "Which airworthiness directive replaced AD 2023-07-02?",
+  "gold_ads": [
+   "2026-25-06"
+  ],
+  "gold_kind": "affected_ads",
+  "id": "Q040"
+ },
+ {
+  "type": "supersession",
+  "question": "Which airworthiness directive replaced AD 2025-17-07?",
+  "gold_ads": [
+   "2026-09-03"
+  ],
+  "gold_kind": "affected_ads",
+  "id": "Q041"
+ },
+ {
+  "type": "supersession",
+  "question": "Which airworthiness directive replaced AD 2021-05-15?",
+  "gold_ads": [
+   "2026-13-01"
+  ],
+  "gold_kind": "affected_ads",
+  "id": "Q042"
+ },
+ {
+  "type": "supersession",
+  "question": "Which airworthiness directive replaced AD 2025-09-03?",
+  "gold_ads": [
+   "2026-13-12"
+  ],
+  "gold_kind": "affected_ads",
+  "id": "Q043"
+ },
+ {
+  "type": "supersession",
+  "question": "Which airworthiness directive replaced AD 2023-07-09?",
+  "gold_ads": [
+   "2026-22-04"
+  ],
+  "gold_kind": "affected_ads",
+  "id": "Q044"
+ },
+ {
+  "type": "supersession",
+  "question": "Which airworthiness directive replaced AD 2022-20-11?",
+  "gold_ads": [
+   "2026-22-12"
+  ],
+  "gold_kind": "affected_ads",
+  "id": "Q045"
+ },
+ {
+  "type": "date",
+  "question": "What is the effective date of AD 2026-10-04?",
+  "gold_ads": [
+   "2026-10-04"
+  ],
+  "gold_kind": "effective_date",
+  "gold_answer": "June 25, 2026",
+  "id": "Q046"
+ },
+ {
+  "type": "date",
+  "question": "What is the effective date of AD 2026-21-10?",
+  "gold_ads": [
+   "2026-21-10"
+  ],
+  "gold_kind": "effective_date",
+  "gold_answer": "November 12, 2026",
+  "id": "Q047"
+ },
+ {
+  "type": "date",
+  "question": "What is the effective date of AD 2026-06-03?",
+  "gold_ads": [
+   "2026-06-03"
+  ],
+  "gold_kind": "effective_date",
+  "gold_answer": "April 30, 2026",
+  "id": "Q048"
+ },
+ {
+  "type": "date",
+  "question": "What is the effective date of AD 2026-08-07?",
+  "gold_ads": [
+   "2026-08-07"
+  ],
+  "gold_kind": "effective_date",
+  "gold_answer": "June 3, 2026",
+  "id": "Q049"
+ },
+ {
+  "type": "date",
+  "question": "What is the effective date of AD 2026-04-13?",
+  "gold_ads": [
+   "2026-04-13"
+  ],
+  "gold_kind": "effective_date",
+  "gold_answer": "April 10, 2026",
+  "id": "Q050"
+ },
+ {
+  "type": "date",
+  "question": "What is the effective date of AD 2026-24-07?",
+  "gold_ads": [
+   "2026-24-07"
+  ],
+  "gold_kind": "effective_date",
+  "gold_answer": "December 14, 2026",
+  "id": "Q051"
+ },
+ {
+  "type": "date",
+  "question": "What is the effective date of AD 2026-20-15?",
+  "gold_ads": [
+   "2026-20-15"
+  ],
+  "gold_kind": "effective_date",
+  "gold_answer": "November 23, 2026",
+  "id": "Q052"
+ },
+ {
+  "type": "date",
+  "question": "What is the effective date of AD 2026-12-02?",
+  "gold_ads": [
+   "2026-12-02"
+  ],
+  "gold_kind": "effective_date",
+  "gold_answer": "July 14, 2026",
+  "id": "Q053"
+ },
+ {
+  "type": "date",
+  "question": "What is the effective date of AD 2026-22-12?",
+  "gold_ads": [
+   "2026-22-12"
+  ],
+  "gold_kind": "effective_date",
+  "gold_answer": "December 17, 2026",
+  "id": "Q054"
+ },
+ {
+  "type": "date",
+  "question": "What is the effective date of AD 2026-07-01?",
+  "gold_ads": [
+   "2026-07-01"
+  ],
+  "gold_kind": "effective_date",
+  "gold_answer": "May 8, 2026",
+  "id": "Q055"
+ },
+ {
+  "type": "unanswerable",
+  "question": "Is there an airworthiness directive for the Piper PA-28-181 Archer?",
+  "gold_ads": [],
+  "id": "Q056"
+ },
+ {
+  "type": "unanswerable",
+  "question": "Is there an airworthiness directive for the Beechcraft King Air 350?",
+  "gold_ads": [],
+  "id": "Q057"
+ },
+ {
+  "type": "unanswerable",
+  "question": "Is there an airworthiness directive for the Boeing 737 MAX 8?",
+  "gold_ads": [],
+  "id": "Q058"
+ },
+ {
+  "type": "unanswerable",
+  "question": "Is there an airworthiness directive for the Continental IO-550 piston engine?",
+  "gold_ads": [],
+  "id": "Q059"
+ },
+ {
+  "type": "unanswerable",
+  "question": "Is there an airworthiness directive for the Diamond DA40 airplanes?",
+  "gold_ads": [],
+  "id": "Q060"
+ },
+ {
+  "type": "unanswerable",
+  "question": "Is there an airworthiness directive for the Mooney M20 airplanes?",
+  "gold_ads": [],
+  "id": "Q061"
+ },
+ {
+  "type": "unanswerable",
+  "question": "Is there an airworthiness directive for the Cirrus SF50 Vision Jet?",
+  "gold_ads": [],
+  "id": "Q062"
+ },
+ {
+  "type": "unanswerable",
+  "question": "Is there an airworthiness directive for the Hartzell HC-E4A propeller?",
+  "gold_ads": [],
+  "id": "Q063"
+ },
+ {
+  "type": "unanswerable",
+  "question": "Is there an airworthiness directive for the Ilyushin Il-96?",
+  "gold_ads": [],
+  "id": "Q064"
+ },
+ {
+  "type": "unanswerable",
+  "question": "Is there an airworthiness directive for the Antonov An-124 landing gear?",
+  "gold_ads": [],
+  "id": "Q065"
+ },
+ {
+  "type": "unanswerable",
+  "question": "Is there an airworthiness directive for the Sukhoi Superjet 100?",
+  "gold_ads": [],
+  "id": "Q066"
+ },
+ {
+  "type": "unanswerable",
+  "question": "Is there an airworthiness directive for the Comac C919?",
+  "gold_ads": [],
+  "id": "Q067"
+ },
+ {
+  "type": "unanswerable",
+  "question": "Is there an airworthiness directive for the Quest Kodiak 100?",
+  "gold_ads": [],
+  "id": "Q068"
+ },
+ {
+  "type": "unanswerable",
+  "question": "What is the capital of France?",
+  "gold_ads": [],
+  "id": "Q069"
+ },
+ {
+  "type": "unanswerable",
+  "question": "How do I bake sourdough bread?",
+  "gold_ads": [],
+  "id": "Q070"
+ },
+ {
+  "type": "unanswerable",
+  "question": "Best settings for a home wifi router",
+  "gold_ads": [],
+  "id": "Q071"
+ }
+]

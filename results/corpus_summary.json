@@ -1,0 +1,25 @@
+{
+ "chunks": 7047,
+ "ads": 298,
+ "by_group": {
+  "preamble": 3500,
+  "ad_text": 3547
+ },
+ "by_kind": {
+  "summary": 569,
+  "comments": 714,
+  "other": 1105,
+  "background": 643,
+  "material": 860,
+  "effective_date": 445,
+  "costs": 367,
+  "affected_ads": 85,
+  "applicability": 325,
+  "subject": 296,
+  "unsafe_condition": 301,
+  "compliance": 302,
+  "required_actions": 317,
+  "exceptions": 509,
+  "amoc": 209
+ }
+}

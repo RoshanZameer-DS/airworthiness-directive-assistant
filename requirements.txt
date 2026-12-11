@@ -1,0 +1,7 @@
+pandas
+numpy
+rank-bm25
+scikit-learn
+streamlit
+plotly
+pytest
