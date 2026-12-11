@@ -114,6 +114,7 @@ with tab_lim:
     st.markdown(f"""
 - **A sample, not the whole book.** {n_ads} directives published {dates[0]} to {dates[-1]}. Older directives, and any published after, are missing, so "not found" never means "no directive exists".
 - **Search, not judgement.** Whether a directive applies to a given aircraft depends on serial numbers, modifications and service history. This tool can narrow a search; it cannot clear an aircraft.
+- **It does not read serial-number ranges or service-bulletin status.** It finds the Applicability section for a model, but it does not check whether a given serial number falls inside the affected range, or whether a service bulletin or modification already embodied changes whether the directive applies. For those cases a person has to read the directive. This is the case the 67% to 87% applicability result does not cover.
 - **Replacement links are partial.** It only knows about replacements inside the sample ({sum(o in ad_title for o in repl)} older directives here have a newer one in the sample).
 - **No AI model writes the answers.** Results are the directive's own text, retrieved by keyword search. That keeps it free and auditable, and it cannot paraphrase wrongly. The cost is that it does not summarise.
 - **Odd questions can slip through.** Abstention triggers on terms the sample has never seen; an off-topic question made only of words the sample contains (for example, the capital of France) is not refused.

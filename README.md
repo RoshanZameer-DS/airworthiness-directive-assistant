@@ -37,6 +37,7 @@ Abstention: 15/16 unanswerable questions refused, 0/55 real questions wrongly re
 ## Limits
 
 - **A sample, not the whole book:** 298 Federal Register documents (293 distinct AD numbers) published 2026-02-02 to 2026-12-10. "Not found" never means "no directive exists".
+- **Serial numbers and service bulletins are not read.** It finds the Applicability section for a model, but does not check whether a given serial number is in the affected range, or whether an embodied service bulletin or modification changes applicability. A person has to read the directive for those cases. A reader pointed this out; I have not tested it on such cases yet.
 - **Replacement links are partial:** only replacements inside the sample are known (76 links found, 5 where the older directive is itself in the sample).
 - **No summaries.** It returns text; it does not explain it.
 - Independent project. Not affiliated with or endorsed by the FAA.
