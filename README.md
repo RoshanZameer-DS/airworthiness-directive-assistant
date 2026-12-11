@@ -2,7 +2,7 @@
 
 Ask a question about FAA airworthiness directives and get back the exact section of the directive that answers it, with its AD number and a link to the source. It is a search aid built to be checked: every result is the directive's own text, nothing is paraphrased, and it says "not found" instead of guessing.
 
-**Live app: https://airworthiness-directive-assistant.streamlit.app/** (link goes live once deployed)
+**Live app: https://airworthiness-directive-assistant.streamlit.app/**
 
 **It is a search aid, never an airworthiness decision.** Whether a directive applies to a particular aircraft depends on serial numbers, modifications and service history that this tool does not see.
 
